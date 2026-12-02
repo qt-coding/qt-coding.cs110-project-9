@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minecraft Turtle Project - Quan Tran</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <img src="banhbao-project8.png" alt="Cute steaming bao profile illustration for Quan Tran">
+        <h1>Minecraft Turtle Project</h1>
+        <p>CS 110 Project | <a href="index.html" title="Back to Resume">← Back to Resume</a></p>
+        <hr>
+    </header>
+
+    <main>
+        <section>
+            <h2>About the Project</h2>
+            <p>
+                This project is about creating a Minecraft scene using Python's Turtle graphics module. I used basic shape and movement tools to build composite elements such as a dirt house, Steve, a pig, a sword, trees, and clouds. To refactor the code cleanly, I moved away from grouping many steps into one function and broke individual scene elements into standalone functions with position parameters so objects could be placed and reused easily across the canvas.
+            </p>
+        </section>
+
+        <section>
+            <h2>Sample Code</h2>
+            <p>
+                This function draws numerous objects at a chosen spot on the canvas using independent positioning so it can be placed cleanly alongside the rest of the scene:
+            </p>
+            <ul>
+                <li><strong>t:</strong> The turtle graphics object used for drawing</li>
+                <li><strong>x, y:</strong> Starting position coordinates for placing the object</li>
+                <li><strong>size:</strong> The size of the object to be drawn</li>
+            </ul>
+
+            <img src="turtle-sample-code.jpg" alt="Screenshot of refactored Python Turtle functions including draw_cloud, draw_tree, and draw_sword">
+        </section>
+
+        <section>
+            <h2>Final Scene</h2>
+            <p>
+                Here's the completed Turtle graphics scene featuring Steve, a pig, a dirt house, and a sword, expanded with clouds, trees, and extra houses:
+            </p>
+            <img src="turtle-final-scene.jpg" alt="Screenshot of completed Minecraft Turtle enhanced scene">
+            <p>
+                The scene combines multiple composite shapes built from Turtle drawing functions and helper routines. Refactoring key elements like separating the independent pig and sword functions made the expanded scene readable and straightforward to adjust without rewriting the whole code.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>
+            &copy; 2026 Quan Tran | <a href="index.html">Home</a> | background images from:
+            <a href="https://vecteezy.com/" target="_blank" rel="noopener noreferrer" title="Visit Vecteezy background image source">https://vecteezy.com/</a>
+        </p>
+    </footer>
+</body>
+</html>

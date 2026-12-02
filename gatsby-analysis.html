@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Great Gatsby Text &amp; Verb Analysis - Quan Tran</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <img src="banhbao-project8.png" alt="Cute steaming bao profile illustration for Quan Tran">
+        <h1><em>The Great Gatsby</em> Text &amp; Verb Frequency Analysis</h1>
+        <p>CS 110 Project | <a href="index.html" title="Back to Resume">← Back to Resume</a></p>
+        <hr>
+    </header>
+
+    <main>
+        <section>
+            <h2>About the Project</h2>
+            <p>
+                For this CS 110 natural language processing project, I analyzed an approximately 10,000-word excerpt from F. Scott Fitzgerald's <em>The Great Gatsby</em> using Python and <code>spaCy</code>. After fetching and caching the text in Python, I compared raw word frequencies against cleaned, lemmatized tokens and built a custom function to extract the 10 most frequent verbs in the passage.
+            </p>
+            <p>
+                <a href="https://colab.research.google.com/drive/1EDjWuw0fMOICAQ3Kz0DgV-Fg-d0IyCax#scrollTo=71ARovxm-j7r" target="_blank" rel="noopener noreferrer" title="Open Project 5 notebook in Google Colab">Open Full Notebook in Google Colab ↗</a>
+            </p>
+        </section>
+
+        <section>
+            <h2>How It Works</h2>
+            <ul>
+                <li><strong>Data Fetching &amp; Baseline Counts:</strong> Downloads the plain-text excerpt from a hosted Gist URL, caches it locally, and measures baseline character, line, and raw word counts before any filtering.</li>
+                <li><strong>SpaCy Tokenization &amp; Normalization:</strong> Converts the text to lowercase, processes it with <code>en_core_web_sm</code>, removes stop words, punctuation, numbers, and tokens of two characters or fewer, and reduces remaining words to their base lemmas.</li>
+                <li><strong>Extended Verb Frequency Analysis:</strong> Filters the <code>spaCy</code> document specifically for non-stop <code>VERB</code> tokens and ranks the top 10 lemmatized actions across the excerpt.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Key Findings</h2>
+            <p>
+                Before preprocessing, the top 10 list was dominated by common filler words such as <em>the</em> (470), <em>a</em> (347), and <em>and</em> (305), revealing little about the story itself. Once stop words and punctuation were removed and words were lemmatized, meaningful terms surfaced at the top—led by character names and actions like <em>tom</em> (62), <em>say</em> (47), <em>look</em> (45), and <em>daisy</em> (36).
+            </p>
+            <p>
+                In the extended verb analysis, the most frequent verbs—including <em>say</em>, <em>look</em>, <em>know</em>, <em>come</em>, <em>go</em>, <em>think</em>, <em>get</em>, <em>turn</em>, <em>hear</em>, and <em>sit</em>—highlighted how heavily the excerpt relies on dialogue, perception, and character movement.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>
+            &copy; 2026 Quan Tran | <a href="index.html">Home</a> | background images from:
+            <a href="https://vecteezy.com/" target="_blank" rel="noopener noreferrer" title="Visit Vecteezy background image source">https://vecteezy.com/</a>
+        </p>
+    </footer>
+</body>
+</html>
